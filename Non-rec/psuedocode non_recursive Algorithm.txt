@@ -1,0 +1,16 @@
+//pseudocode for non-recursive Algorithm
+
+Algorithm Candle(arr, n)
+
+    tallest_candle ← arr[0]
+    count ← 0
+
+    FOR i ← 0 TO n-1 DO
+        IF arr[i] > tallest_candle then
+            tallest_candle ← arr[i]
+       
+    FOR i ← 0 TO n-1 DO
+        IF arr[i] == tallest_candle then
+            count ← count + 1
+        
+    RETURN count
